@@ -22,6 +22,8 @@ const products = [
   { id: 16, name: "Pink Short",              category: "Shorts",      price: "KSh 1,500", image: "/products/pink-short.jpg",    colors: ["Pink"] },
   { id: 17, name: "White Dress",             category: "Dresses",     price: "KSh 4,500", image: "/products/white-dress.jpg",   colors: ["White"] },
   { id: 18, name: "Grey Top",                category: "Tops",        price: "KSh 1,000", image: "/products/grey-top.jpg",      colors: ["Grey"] },
+  { id: 19, name: "Rasta Fringe Skirt Set",  category: "Sets",        price: "KSh 3,000", image: "/products/rasta-fringe-set.jpg", colors: ["Red", "Yellow", "Green", "White"] },
+  { id: 20, name: "Kids' Crochet Shorts",    category: "Shorts",      price: "KSh 700",   image: "/products/kids-crochet-shorts.jpg", colors: ["Brown", "White"] },
 ];
 
 const categories = ["All Pieces", "Sets", "Dresses", "Tops", "Skirts", "Shorts", "Accessories", "Footwear", "Bags", "Baby"];
@@ -78,7 +80,7 @@ export default function ProductsSection() {
                 className={`object-cover scale-[1.05] group-hover:scale-[1.1] transition-transform duration-500 ${product.imgPosition ?? ""}`}
               />
               <div className="absolute inset-0 bg-[#2C1810]/0 group-hover:bg-[#2C1810]/40 transition-all duration-300 flex items-end justify-center pb-5">
-                <span className="bg-white text-[#2C1810] text-xs font-bold px-5 py-2.5 rounded-full opacity-0 group-hover:opacity-100 translate-y-3 group-hover:translate-y-0 transition-all duration-300 uppercase tracking-wide">
+                <span className="order-prompt bg-white text-[#2C1810] text-xs font-bold px-4 sm:px-5 py-2.5 rounded-full uppercase tracking-wide">
                   Order via WhatsApp
                 </span>
               </div>
@@ -88,7 +90,7 @@ export default function ProductsSection() {
                 </span>
               </div>
             </div>
-            <p className="text-sm font-bold text-[#2C1810] truncate">{product.name}</p>
+            <p className="text-sm font-bold text-[#2C1810] line-clamp-2 min-h-10">{product.name}</p>
             <div className="flex items-center justify-between mt-1">
               <span className="text-[#E2725B] text-sm font-bold">{product.price}</span>
               <div className="flex gap-1 flex-wrap justify-end">
