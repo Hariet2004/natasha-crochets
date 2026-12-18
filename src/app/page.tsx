@@ -250,7 +250,7 @@ export default function Home() {
             { icon: <FaWhatsapp size={24} color="#25D366" />, label: "WhatsApp", value: "+254 716 515062", href: whatsapp },
             { icon: <FaInstagram size={24} color="#E1306C" />, label: "Instagram", value: "@natashaunfiltered2.0", href: instagram },
             { icon: <FaTiktok size={22} color="#010101" />, label: "TikTok", value: "@natash_a2.0", href: tiktok },
-            { icon: <FaEnvelope size={22} color="#E2725B" />, label: "Email", value: "Harietwambui@outlook.com", href: "mailto:Harietwambui@outlook.com" },
+            { icon: <FaEnvelope size={22} color="#E2725B" />, label: "Email", value: "wairimunatasha651@gmail.com", href: "mailto:wairimunatasha651@gmail.com" },
             { icon: <FaPhone size={22} color="#E2725B" />, label: "Call / SMS", value: "+254 716 515062", href: "tel:+254716515062" },
           ].map((c) => (
             <a key={c.label} href={c.href} target="_blank" rel="noopener noreferrer"
